@@ -79,7 +79,7 @@
   document.getElementById('intake-token').value=t;
   fetch(API+'/intake/check?t='+encodeURIComponent(t)).then(function(r){return r.json()}).then(function(d){
     if(!d.ok)return bad();
-    document.getElementById('intake-hello').textContent='Hello '+d.first_name+'.';
+    document.getElementById('intake-hello').textContent=d.applicants>1&&d.applicant>1?'Hello. This is the form for applicant '+d.applicant+' of '+d.applicants+'. Please answer with your own details.':'Hello '+d.first_name+'.';
     if(d.submitted)msg.innerHTML='<p class="small">We already have your answers. Sending this form again will update them.</p>';
   }).catch(function(){});
   form.addEventListener('submit',function(e){
