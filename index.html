@@ -73,7 +73,7 @@
    "@id": "https://irishrootspack.com/#service",
    "name": "Foreign Births Register eligibility check and application preparation",
    "serviceType": "Document preparation for Irish Foreign Births Register applications",
-   "description": "We check which route applies, map your family link, list the certificates to order and where, check them when they arrive, prepare your online form answers and check your pack before you post. You order certificates, submit the DFA's online form, pay the DFA fee and post the application yourself. Not legal advice. No guarantee of outcome.",
+   "description": "We check which route applies, map your family link, list the certificates to order and where, check them when they arrive, prepare your online form answers and check your pack before you post. If the DFA asks for more documents within 12 months, we review that one request and tell you what to send. You order certificates, submit the DFA's online form, pay the DFA fee and post the application yourself. Not legal advice. No guarantee of outcome.",
    "provider": {
     "@id": "https://irishrootspack.com/#org"
    },
@@ -120,7 +120,7 @@
      "name": "My parent was born in Ireland. Do I need this?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. If a parent born on the island of Ireland was an Irish citizen when you were born, you're already an Irish citizen and can apply for a passport directly. Please don't buy this pack. If you've already bought it, you can choose a 50% refund (£49.50) plus our help with your passport application, or a full £99 refund."
+      "text": "No. If a parent born on the island of Ireland was an Irish citizen when you were born, you're already an Irish citizen and can apply for a passport directly. Please don't buy this pack. If you've already bought it and our document check shows this applies to you, you can choose a 50% refund (£49.50) plus our help with your passport application, or a full £99 refund. If you haven't chosen within 14 days of us telling you, we refund the £99 in full."
      }
     },
     {
@@ -181,6 +181,22 @@
     },
     {
      "@type": "Question",
+     "name": "What if the DFA asks for more documents?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "If the DFA writes to you within 12 months of your order, forward us its message. We review that one request and tell you in plain English what to send and how, within 48 hours. This covers one DFA request; we don't contact the DFA or send documents for you."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What's your refund policy?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "If the DFA returns your application for a reason on our pre-post checklist, we refund the £99 in full (email us within 30 days of the DFA's return letter with a copy). If our document check shows you are already an Irish citizen by birth through a parent born on the island of Ireland, you choose 50% back (£49.50) plus passport help, or a full refund; if you haven't chosen within 14 days we refund in full. If you aren't eligible or don't live in the UK, we refund in full. You also have a 14-day right to cancel."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "How do I contact you?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -199,10 +215,13 @@
     <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">IRP</span> Irish Roots Pack</a>
     <nav aria-label="Main">
       <a href="#included">What's included</a>
+      <a href="/sample/">Sample pack</a>
+      <a href="#compare">Compare</a>
       <a href="#posting">Posting checklist</a>
       <a href="#quiz">Eligibility check</a>
       <a href="#faq">FAQ</a>
       <a href="/guides/">Guides</a>
+      <a href="/about/">About</a>
     </nav>
     <a class="nav-guides-mobile" href="/guides/">Guides</a>
   </div>
@@ -212,6 +231,7 @@
   <section class="hero">
     <div class="wrap">
       <p class="gov-notice" role="note"><strong>Private business, not a government website.</strong> Irish Roots Pack is not part of the Irish government. You can apply directly on the <a href="https://www.ireland.ie/en/dfa/citizenship/born-abroad/registering-a-foreign-birth/" rel="noopener" target="_blank">official Department of Foreign Affairs page</a> without paying us anything.</p>
+      <p class="who-line small"><strong>Who checks your pack:</strong> the Irish Roots Pack team, with every pack checked by Mark, whose father and grandfather were from Londonderry. <a href="/about/">About us</a> · <a href="/sample/">See a fictional sample pack</a></p>
       <p class="eyebrow">Foreign Births Register · for UK families · <strong>UK residents only</strong></p>
       <h1>Eligibility check and application preparation for the Foreign Births Register</h1>
       <p class="lead">For UK adults with a grandparent born on the island of Ireland, and parents adding their children. We check which route applies to you, map your family link, tell you exactly which certificates to order and where, check them when they arrive and prepare your form answers. You order the certificates, submit the online form, pay the DFA fee, sign and post.</p>
@@ -220,8 +240,10 @@
         <div class="cta-group">
           <a class="btn btn-primary" href="https://buy.stripe.com/7sY8wPaWc0ZJ6Gn6VPaAw01" data-buy>Start my application prep, £99</a>
           <a class="btn btn-ghost" href="#quiz">Free eligibility check</a>
+          <a class="btn btn-ghost" href="/sample/">See a sample pack</a>
           <p class="uk-only" data-uk-only>UK residents only</p>
-          <p class="refund-note small" data-refund>Refund: if the DFA returns your application for a reason on our pre-post checklist, we refund the £99 in full. Don't need the FBR after all? Choose 50% back plus passport help, or a full refund. <a href="#refund">How refunds work</a></p>
+          <p class="refund-note small" data-refund>Refund: if the DFA returns your application for a reason on our pre-post checklist, we refund the £99 in full. If our check shows you don't need the FBR because you're already Irish by birth, you choose 50% back plus passport help, or a full refund. <a href="/refunds/">How refunds work</a></p>
+          <p class="terms-line small muted">By ordering you agree to our <a href="/terms/">Terms</a>. See also our <a href="/privacy/">Privacy notice</a> and <a href="/refunds/">Refunds</a> page, and your <a href="/terms/#cancel">14-day right to cancel</a>.</p>
         </div>
       </div>
       <p class="small muted">The official DFA fee (€278 adult / €153 under 18) is separate. You pay it online to the DFA yourself when you submit the official online form. Certificate fees are also separate and paid by you directly to the issuing offices.</p>
@@ -245,8 +267,10 @@
         <li><h3>Online form answers prepared</h3><p>We prepare your answers for the official online application so the details match your certificates exactly. You enter them, submit the form and pay the DFA fee online yourself.</p></li>
         <li><h3>Witness kit</h3><p>Who can witness, what they sign and stamp, which photos and copies they certify, and a one-page sheet to hand them on the day.</p></li>
         <li><h3>Pre-post check against every DFA requirement</h3><p>Before you post, send us photos or scans of your assembled pack and we check it item by item against every requirement on the DFA's current page.</p></li>
+        <li><h3>One review if the DFA asks for more</h3><p>If the DFA writes to you within 12 months of your order asking for more documents or information, forward us its message. We review that one request and tell you in plain English what to send and how, within 48 hours. See <a href="/terms/#dfa-query">what is and isn't covered</a>.</p></li>
       </ol>
       <p class="note"><strong>48h for our part.</strong> We turn round each step that's ours (the eligibility check, your certificate list, the certificate check, your form answers and the pre-post check) within 48 hours of receiving what we need from you. How long the issuing offices take to send certificates, and the DFA's processing time, are outside our control.</p>
+      <p class="note"><a href="/sample/">See what a pack looks like</a>: a fictional example family, with the sections you receive and a mismatch we would catch.</p>
       <p class="note"><strong>You stay in control.</strong> The application is yours. You order your certificates, submit the online form, pay the DFA fee online, sign in front of your witness and post the pack yourself. That's how the official process works.</p>
     </div>
   </section>
@@ -298,22 +322,22 @@
   <section id="compare" class="section">
     <div class="wrap">
       <h2>The honest comparison</h2>
-      <p>You can do all of this yourself for free. The official guidance is on the DFA website. Here's what each option involves.</p>
+      <p>You can do all of this yourself for free. The official guidance is on the DFA website. Irish Roots Pack is the checking step: a second pair of eyes before you post. It isn't a done-for-you service. Here's how the three options differ.</p>
       <div class="table-wrap">
-        <table>
-          <thead><tr><th></th><th>Do it yourself</th><th>Irish Roots Pack</th></tr></thead>
+        <table class="stack">
+          <thead><tr><th scope="col"></th><th scope="col">Do it yourself with the DFA</th><th scope="col" class="us">Irish Roots Pack</th><th scope="col">Done-for-you services</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Our fee</th><td>£0</td><td>£99</td></tr>
-            <tr><th scope="row">Official DFA fee</th><td>€278 adult / €153 under 18, paid online by you</td><td>€278 adult / €153 under 18, paid online by you</td></tr>
-            <tr><th scope="row">Certificates</th><td>You work out which you need, then order them</td><td>You order them, using our list and links; fees paid by you to the issuing offices</td></tr>
-            <tr><th scope="row">Certificate and form checks</th><td>You do them</td><td>Certificate checker, form answers prepared, pre-post check against every DFA requirement</td></tr>
-            <tr><th scope="row">Signing, witnessing, posting</th><td>You</td><td>You, with our witness kit and posting checklist</td></tr>
-            <tr><th scope="row">Turnaround for our part</th><td>Not applicable</td><td>48h per step</td></tr>
-            <tr><th scope="row">DFA processing time</th><td>About 12 months</td><td>About 12 months: we can't speed it up</td></tr>
+            <tr><th scope="row">Their fee</th><td data-label="Do it yourself with the DFA">£0</td><td data-label="Irish Roots Pack" class="us">£99</td><td data-label="Done-for-you services">From about £295 to £1,950 in the prices we found</td></tr>
+            <tr><th scope="row">Official DFA fee</th><td data-label="Do it yourself with the DFA">€278 adult / €153 under 18, paid by you</td><td data-label="Irish Roots Pack" class="us">€278 adult / €153 under 18, paid by you</td><td data-label="Done-for-you services">Included in some prices, extra in others. Check what is included</td></tr>
+            <tr><th scope="row">Who does the work</th><td data-label="Do it yourself with the DFA">You</td><td data-label="Irish Roots Pack" class="us">You, with our route check, certificate list, form answers, witness kit and pre-post check</td><td data-label="Done-for-you services">The provider does more of it for you. How much varies by provider</td></tr>
+            <tr><th scope="row">Certificate and pack check</th><td data-label="Do it yourself with the DFA">You do it</td><td data-label="Irish Roots Pack" class="us">We check names, dates and places across every generation, and your assembled pack, against the DFA's list</td><td data-label="Done-for-you services">Usually part of the service</td></tr>
+            <tr><th scope="row">If the DFA asks for more</th><td data-label="Do it yourself with the DFA">The DFA's Customer Service Hub can answer FBR queries</td><td data-label="Irish Roots Pack" class="us">One review of that request within 12 months, and we tell you what to send</td><td data-label="Done-for-you services">Some handle DFA queries for you</td></tr>
+            <tr><th scope="row">DFA processing time</th><td data-label="Do it yourself with the DFA">About 12 months</td><td data-label="Irish Roots Pack" class="us">About 12 months: we can't speed it up</td><td data-label="Done-for-you services">About 12 months: the DFA decides the timing</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="small muted">Official fees and timings: <a href="https://www.ireland.ie/en/dfa/citizenship/born-abroad/registering-a-foreign-birth/" rel="noopener" target="_blank">Department of Foreign Affairs – Registering a foreign birth</a>. These can change. Always check the official page.</p>
+      <p class="small muted">DFA fees, timings and its Customer Service Hub: <a href="https://www.ireland.ie/en/dfa/citizenship/born-abroad/registering-a-foreign-birth/" rel="noopener" target="_blank">Department of Foreign Affairs – Registering a foreign birth</a>. Done-for-you prices are the lowest and highest list prices we found on providers' own websites on 8 December 2026. We haven't verified what any provider delivers, and packages differ in what they include. These can change. Always check the official page and each provider's own terms.</p>
+      <p class="small muted">The DFA has said that about 30% of Foreign Births Register applications arrive incomplete and need further information or documents (<a href="https://www.oireachtas.ie/en/debates/question/2026-11-25/5/" rel="noopener" target="_blank">written answer to the Dáil, 25 November 2026</a>). Checking before you post, and having help if the DFA asks for more, is what our £99 is for.</p>
     </div>
   </section>
 
@@ -356,10 +380,11 @@
     <div class="wrap narrow">
       <h2>Questions</h2>
       <details><summary>What is the Foreign Births Register?</summary><p>It's how people born outside Ireland become Irish citizens through an Irish-born grandparent, or through a parent who was an Irish citizen when they were born but wasn't born in Ireland. Once you're entered on the register you're an Irish citizen and can apply for an Irish passport.</p></details>
-      <details><summary>My parent was born in Ireland. Do I need this?</summary><p>No. If a parent born on the island of Ireland was an Irish citizen when you were born, you're already an Irish citizen and can apply for a passport directly. Please don't buy this pack. If you've already bought it, you can choose a 50% refund (£49.50) plus our help with your passport application, or a full £99 refund. <a href="#refund">How refunds work</a></p></details>
+      <details><summary>My parent was born in Ireland. Do I need this?</summary><p>No. If a parent born on the island of Ireland was an Irish citizen when you were born, you're already an Irish citizen and can apply for a passport directly. Please don't buy this pack. If you've already bought it and our document check shows this applies to you, you can choose a 50% refund (£49.50) plus our help with your passport application, or a full £99 refund. <a href="#refund">How refunds work</a></p></details>
       <details><summary>Does Northern Ireland count?</summary><p>The DFA's rules refer to the island of Ireland, so a grandparent born in Northern Ireland can qualify. If you're unsure, the eligibility check comes first, before you order any certificates.</p></details>
       <details><summary>Who orders the certificates?</summary><p>You do, directly from the official issuing offices: <a href="https://www.gov.uk/order-copy-birth-death-marriage-certificate" rel="noopener" target="_blank">GRO</a> for England and Wales, <a href="https://www.nrscotland.gov.uk/registration/order-a-copy-of-a-certificate/" rel="noopener" target="_blank">NRS</a> for Scotland, <a href="https://www.nidirect.gov.uk/services/go-groni-online" rel="noopener" target="_blank">GRONI</a> for Northern Ireland and <a href="https://www.certificates.ie/" rel="noopener" target="_blank">certificates.ie</a> for the Republic of Ireland. You pay their fees to them. Our £99 doesn't include any certificate fees, and we don't order certificates on your behalf. We give you the exact list of what to order, then check the certificates when they arrive.</p></details>
-      <details id="refund"><summary>What's your refund policy?</summary><p>If the DFA returns your application for a reason on our pre-post checklist, we refund the £99 in full.</p><p>The refund doesn't cover DFA fees, certificate costs, eligibility decisions, or anything we weren't shown before you posted.</p><p>To claim, email us within 30 days of the date on the DFA's return letter, with a copy of the letter.</p><p>Don't need the Foreign Births Register after all? If our check shows you can apply for an Irish passport directly (for example, because a parent was born on the island of Ireland), you choose: a 50% refund (£49.50) plus our help with your passport application, or a full £99 refund if you'd rather not have the help.</p></details>
+      <details id="refund"><summary>What's your refund policy?</summary><p><strong>1. The DFA returns your application.</strong> If the DFA returns your application for a reason on our pre-post checklist, we refund the £99 in full. Email us within 30 days of the date on the DFA's return letter, with a copy of the letter.</p><p><strong>2. You turn out not to need the FBR.</strong> This applies when our document check shows that you (or the person applying) are already an Irish citizen by birth, because a parent was born on the island of Ireland and was an Irish citizen when you were born, so you can apply for an Irish passport directly. We'll tell you, and show you the certificate or answer that shows it. You then choose: a 50% refund (£49.50) plus our help with your passport application, or a full £99 refund if you'd rather not have the help. If you haven't chosen within 14 days of us telling you, we refund the £99 in full.</p><p><strong>3. You're not eligible, or outside the UK.</strong> If our check shows you can't qualify through this route, or you don't live in the UK, we refund the £99 in full.</p><p>The refund doesn't cover DFA fees, certificate costs, DFA decisions, or anything we weren't shown before you posted. Separately, you have a 14-day right to cancel. See <a href="/refunds/">our refunds page</a> and <a href="/terms/#cancel">the Terms</a>.</p></details>
+      <details id="dfa-query"><summary>What if the DFA asks for more documents?</summary><p>The DFA says about 30% of applications arrive incomplete and need more information or documents. If the DFA writes to you within 12 months of your order, forward us its message. We review that one request and tell you in plain English what to send and how, within 48 hours.</p><p>This covers one DFA request. We don't contact the DFA for you, send documents for you, or review later requests as part of the £99. If a second request arrives, email us and we'll tell you what we can do.</p></details>
       <details><summary>Can you speed up the DFA's processing?</summary><p>No. Applications are processed in strict date order and currently take about 12 months. No one outside the DFA can change that. What we can do is reduce the risk of your application being returned for missing or inconsistent documents.</p></details>
       <details><summary>Will my original documents be returned?</summary><p>The DFA says it returns all original certificates at the end of the process, by recorded mail, to the address on your application form. You don't need to include a return envelope. Send your pack by recorded post so you can track it.</p></details>
       <details><summary>Can I add my children?</summary><p>Yes. Once you're on the register, children born after your registration can be registered too. Children born before you registered can't qualify through you this way. Tell us about your family and we'll map who qualifies.</p></details>
@@ -387,10 +412,11 @@
     <div class="wrap narrow">
       <div class="final-cta">
         <h2>Ready to start?</h2>
-        <p>Eligibility check and application preparation for £99, with 48h turnaround for our part. Certificate fees and the DFA fee are separate and paid by you directly. You'll get a short intake form after payment.</p>
+        <p>Eligibility check and application preparation for £99, with 48h turnaround for our part. Certificate fees and the DFA fee are separate and paid by you directly. You'll get a short intake form after payment, and one review of any DFA request for more documents within 12 months.</p>
         <a class="btn btn-primary" href="https://buy.stripe.com/7sY8wPaWc0ZJ6Gn6VPaAw01" data-buy>Start my application prep, £99</a>
         <p class="uk-only" data-uk-only>UK residents only</p>
-        <p class="refund-note small" data-refund>Refund: if the DFA returns your application for a reason on our pre-post checklist, we refund the £99 in full. Don't need the FBR after all? Choose 50% back plus passport help, or a full refund. <a href="#refund">How refunds work</a></p>
+        <p class="refund-note small" data-refund>Refund: if the DFA returns your application for a reason on our pre-post checklist, we refund the £99 in full. If our check shows you don't need the FBR because you're already Irish by birth, you choose 50% back plus passport help, or a full refund. <a href="/refunds/">How refunds work</a></p>
+          <p class="terms-line small muted">By ordering you agree to our <a href="/terms/">Terms</a>. See also our <a href="/privacy/">Privacy notice</a> and <a href="/refunds/">Refunds</a> page, and your <a href="/terms/#cancel">14-day right to cancel</a>.</p>
       </div>
     </div>
   </section>
@@ -416,8 +442,9 @@
       <p><strong>Not affiliated with the Irish government.</strong> We are not part of, approved by or connected to the Department of Foreign Affairs or any Irish or UK government body. You can apply directly and free of any service fee via <a href="https://www.ireland.ie/en/dfa/citizenship/born-abroad/registering-a-foreign-birth/" rel="noopener" target="_blank">the DFA's official page</a>.</p>
       <p><strong>UK residents only.</strong> This service is only available to people living in the UK.</p>
       <p><strong>No guarantees.</strong> We can't guarantee the outcome of your application or speed up DFA processing. Decisions are made solely by the DFA.</p>
-      <p><strong>Privacy.</strong> We handle your personal data under UK GDPR. Your documents and details are used only to prepare your application, aren't shared with anyone else, and are deleted once your pack is complete unless you ask us to keep them. Contact <a href="mailto:hello@irishrootspack.com" data-contact>hello@irishrootspack.com</a> to access or delete your data.</p>
+      <p><strong>Privacy.</strong> We handle your personal data under UK GDPR. Your documents and details are used only to prepare your application and aren't sold or used for marketing. We delete them 30 days after we deliver your pack unless you ask us to delete them sooner or keep them longer. Read our <a href="/privacy/">privacy notice</a>, or email <a href="mailto:hello@irishrootspack.com">hello@irishrootspack.com</a> to access or delete your data.</p>
     </div>
+    <p class="small legal-links"><a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/refunds/">Refunds</a> · <a href="/about/">About</a> · <a href="/sample/">Sample pack</a></p>
     <p class="small muted">© <span id="yr"></span> Irish Roots Pack</p>
   </div>
 </footer>
