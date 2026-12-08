@@ -112,3 +112,19 @@ th.us,td.us{background:#f1f7f3}
 .tick{color:#0b5d3b;font-weight:700}.cross{color:#9b2c2c;font-weight:700}
 
 @media(max-width:640px){table.stack tbody th{display:block;width:auto;border:0;padding:8px 14px 2px}}
+/* printable checklist */
+ul.checklist.boxes{list-style:none;padding-left:0}
+ul.checklist.boxes li{position:relative;padding-left:2rem;margin:.55rem 0}
+ul.checklist.boxes li::before{content:"";position:absolute;left:0;top:.28em;width:1.05rem;height:1.05rem;border:2px solid var(--accent-d);border-radius:3px;background:#fff}
+@page{size:A4;margin:12mm}
+@media print{
+.site-header,.site-footer,.help-box,.no-print,.crumbs,.gov-notice{display:none!important}
+body{background:#fff;color:#000;font-size:10pt;line-height:1.35}
+.guide{padding:0}.wrap,.narrow{max-width:none;padding:0}
+h1{font-size:20pt;margin:0 0 6pt}h2{font-size:12pt;margin:9pt 0 3pt;break-after:avoid}
+.lead{font-size:11pt}.last-checked{font-size:9pt;background:none;padding:0}
+ul.checklist.boxes li{margin:.2rem 0;break-inside:avoid}ul.checklist.boxes{margin:.2rem 0 .4rem}.lead{margin:.3rem 0}
+a{color:#000;text-decoration:none}
+.sources a::after{content:" (" attr(href) ")";font-size:7.5pt;word-break:break-all}
+.sources,.related{break-inside:avoid;font-size:9pt}.related{display:none}
+}
