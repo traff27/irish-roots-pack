@@ -19,6 +19,7 @@ Key facts (checked 30 October 2026 against https://www.ireland.ie/en/dfa/citizen
 - [Terms](https://irishrootspack.com/terms/): service, 14-day cancellation right, liability, complaints
 - [Privacy notice](https://irishrootspack.com/privacy/): what we collect, who handles it, 30-day deletion
 - [Refunds](https://irishrootspack.com/refunds/): each refund trigger and how to claim
+- [Cancellation form](https://irishrootspack.com/cancellation-form/): the 14-day right to cancel and a model cancellation form
 
 ## Guides
 - [Foreign Births Register: the complete guide for UK residents](https://irishrootspack.com/guides/foreign-births-register-uk-guide/): Who qualifies, every step from certificates to posting, and what happens after.

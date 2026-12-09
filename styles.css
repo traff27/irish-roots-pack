@@ -466,3 +466,26 @@ ol.plain-steps h3{margin:.2rem 0 .3rem;color:var(--accent-d)}
 .admin-answers dt{font-weight:600;margin-top:12px}
 .admin-answers dd{margin:2px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
 .admin-meta{font-size:15px;color:var(--muted)}
+/* legal fixes (Dec 2026): start choice, authority, fee list, ordering, upload, cancellation form */
+.intake .opts.stack-opts{flex-direction:column;gap:10px}
+.intake .opts.stack-opts label{align-items:flex-start;line-height:1.45}
+.intake .opts.stack-opts input{margin-top:1px}
+.intake label.check{display:flex;gap:10px;align-items:flex-start;font-size:16px;line-height:1.45;margin-top:8px;cursor:pointer}
+.intake label.check input{width:24px;height:24px;min-width:24px;flex:none;margin-top:1px;accent-color:var(--accent)}
+.intake fieldset.invalid{border:2px solid #9b1c1c}
+ul.fee-list{margin:.3rem 0 .6rem;padding-left:1.2rem;font-size:15px}ul.fee-list li{margin:.2rem 0}
+details.mini.ordering{max-width:720px;margin:18px auto 10px;padding:6px 0 0}
+mark.tbc{background:#fff3b0;padding:0 3px;border-radius:3px}
+.upload-box{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;margin:0 0 16px;box-shadow:var(--shadow)}
+.upload-box label{display:block;font-weight:600;margin-bottom:8px}
+.upload-box input[type=file]{display:block;width:100%;box-sizing:border-box;padding:12px;border:2px dashed var(--line);border-radius:8px;background:#fff;font:inherit;font-size:16px}
+.upload-files{list-style:none;padding:0;margin:8px 0 0}
+.upload-files li{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:space-between;padding:10px 0;border-top:1px solid var(--line);font-size:15px}
+.upload-files .fname{font-weight:600;word-break:break-all}
+.upload-progress{font-size:15px;margin:10px 0}
+.form-lines{list-style:none;padding:0;margin:1rem 0}
+.form-lines li{margin:0 0 1.3rem}
+.form-lines .line{display:block;border-bottom:1px solid #555;min-height:1.9rem}
+.model-form{border:2px solid var(--line);border-radius:var(--r);padding:18px 22px;background:#fff;margin:1rem 0 1.5rem}
+@media print{.model-form{border:1px solid #000}.form-lines .line{min-height:2.2rem}}
+.upload-box h2{margin-top:0}

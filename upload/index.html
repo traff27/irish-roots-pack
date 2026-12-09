@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://api.irishrootspack.com; form-action 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Upload your documents | Irish Roots Pack</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#14382c">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<a class="skip" href="#top">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">IRP</span> Irish Roots Pack</a>
+    <nav aria-label="Main">
+      <a href="/#how">How it works</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/#quiz">Eligibility check</a>
+      <a href="/guides/">Guides</a>
+      <a href="/compare/">Compare</a>
+      <a href="/about/">About</a>
+      <a href="/#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+<main id="top" class="guide">
+  <div class="wrap narrow">
+    <h1>Upload your documents</h1>
+    <div id="up-bad" class="note" hidden><p><strong>This link isn't working.</strong> Please use the upload link in your welcome email from hello@irishrootspack.com, or email <a href="mailto:hello@irishrootspack.com">hello@irishrootspack.com</a> and we'll send you a new one.</p></div>
+    <div id="up-locked" class="note" hidden role="status"><p><strong>Your pack has been delivered, so uploads are now closed.</strong> If you need to send us something else, please email <a href="mailto:hello@irishrootspack.com">hello@irishrootspack.com</a>.</p></div>
+    <div id="up-wrap">
+      <p class="lead"><span id="up-hello">Hello.</span> Upload clear scans or phone photos of the documents we've asked for. Only Mark can see them.</p>
+      <ul class="small">
+        <li>PDF, JPG, PNG or HEIC (iPhone photos), up to 10 MB each and 30 files per applicant.</li>
+        <li>Photograph each page flat, in good light, with all four corners showing.</li>
+        <li>Please don't post any originals to us. Your originals go only to the DFA, at the final step.</li>
+        <li>Your files are deleted automatically 30 days after we deliver your pack, or 120 days after your order if we don't (<a href="/privacy/#4-how-long-we-keep-it">privacy notice</a>).</li>
+      </ul>
+      <noscript><p class="note">This page needs JavaScript. If it doesn't work for you, email <a href="mailto:hello@irishrootspack.com">hello@irishrootspack.com</a> and we'll find another way.</p></noscript>
+      <form id="up-form" class="upload-box" novalidate>
+        <label for="up-file">Choose files to upload</label>
+        <input id="up-file" name="file" type="file" multiple accept=".pdf,.jpg,.jpeg,.png,.heic,.heif,application/pdf,image/jpeg,image/png,image/heic,image/heif" aria-describedby="up-help">
+        <p id="up-help" class="hint small">You can choose several files at once.</p>
+        <button type="submit" class="btn btn-primary" id="up-go">Upload</button>
+        <div id="up-msg" class="upload-progress" role="status" aria-live="polite"></div>
+      </form>
+      <section class="upload-box" aria-labelledby="up-list-h">
+        <h2 id="up-list-h" class="h3">Files we have from you</h2>
+        <p id="up-empty" class="small muted">Nothing uploaded yet.</p>
+        <ul id="up-list" class="upload-files"></ul>
+        <p class="small muted">Uploaded something by mistake? Remove it here before we deliver your pack, or email us.</p>
+      </section>
+    </div>
+  </div>
+</main>
+<script src="/upload.js"></script>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <p class="footer-logo"><span class="brand-mark" aria-hidden="true">IRP</span> Irish Roots Pack</p>
+        <p>Foreign Births Register help for UK residents. Every pack checked by Mark.</p>
+        <p><a href="mailto:hello@irishrootspack.com">hello@irishrootspack.com</a></p>
+      </div>
+      <div>
+        <h2>Service</h2>
+        <ul>
+          <li><a href="/#included">What's included</a></li>
+          <li><a href="/#pricing">Pricing</a></li>
+          <li><a href="/#quiz">Free eligibility check</a></li>
+          <li><a href="/sample/">Sample pack</a></li>
+          <li><a href="/compare/">Compare</a></li>
+          <li><a href="/about/">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Free guides</h2>
+        <ul>
+          <li><a href="/guides/foreign-births-register-uk-guide/">Complete UK guide</a></li>
+          <li><a href="/guides/foreign-births-register-documents-checklist/">Documents checklist</a></li>
+          <li><a href="/guides/foreign-births-register-cost-and-processing-time/">Cost and processing time</a></li>
+          <li><a href="/guides/northern-ireland-grandparent-irish-citizenship/">Northern Ireland families</a></li>
+          <li><a href="/free-fbr-document-checklist/">Printable checklist</a></li>
+          <li><a href="/guides/">All guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Legal</h2>
+        <ul>
+          <li><a href="/terms/">Terms</a></li>
+          <li><a href="/privacy/">Privacy</a></li>
+          <li><a href="/refunds/">Refunds</a></li>
+          <li><a href="/cancellation-form/">Cancellation form</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="disclaimer">
+      <h2 class="visually-hidden">Important</h2>
+      <ul class="fine-print">
+        <li><strong>Private business.</strong> Not part of, approved by or connected to the DFA or any Irish or UK government body. You can apply free on <a href="https://www.ireland.ie/en/dfa/citizenship/born-abroad/registering-a-foreign-birth/" rel="noopener" target="_blank">the DFA's official page<span class="visually-hidden"> (opens in new tab)</span></a>.</li>
+        <li><strong>Not legal advice.</strong> We're a document-preparation service. We don't advise on British nationality, UK immigration status or visas.</li>
+        <li><strong>No guarantees.</strong> Only the DFA decides, and we can't speed it up.</li>
+        <li><strong>UK residents only.</strong> The service is only for people living in the UK.</li>
+        <li><strong>Privacy.</strong> Handled under UK GDPR, used only for your application, never sold or used for marketing, and deleted 30 days after we deliver your pack (or 120 days after your order if no pack is delivered), unless you ask otherwise. <a href="/privacy/">Privacy notice</a></li>
+      </ul>
+    </div>
+    <p class="small muted">© <span id="yr">2026</span> Mark Hutchinson trading as Irish Roots Pack · Ground Floor, Radley House, Richardshaw Road, Leeds, LS28 6LE · Not VAT-registered</p>
+  </div>
+</footer>
+</body>
+</html>

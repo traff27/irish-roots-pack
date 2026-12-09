@@ -13,10 +13,14 @@
   function say(text,strong){msg.textContent='';var p=document.createElement('p');p.className=strong?'note':'small';p.textContent=text;msg.appendChild(p)}
   if(!t){bad();return}
   document.getElementById('intake-token').value=t;
+  var up=document.getElementById('intake-upload-link');if(up)up.href='/upload/#t='+t;
+  var startFs=document.getElementById('start-fs'),certFs=document.getElementById('cert-auth-fs');
   fetch(API+'/intake/check?t='+encodeURIComponent(t)).then(function(r){return r.json()}).then(function(d){
     if(!d.ok)return bad();
     if(d.locked)return locked();
     document.getElementById('intake-hello').textContent=d.applicants>1&&d.applicant>1?'Hello. This is the form for applicant '+d.applicant+' of '+d.applicants+'. Please answer with your own details.':'Hello '+d.first_name+'.';
+    if(d.applicant>1&&startFs){startFs.hidden=true;startFs.removeAttribute('data-group-required')} // the start choice belongs to the person who ordered
+    if(d.cert_ordering&&certFs){certFs.hidden=false;certFs.setAttribute('data-group-required','q18_cert_authority')}
     if(d.submitted)say('We already have your answers. Sending this form again will update them.',false);
   }).catch(function(){});
   function questionName(el){
@@ -24,6 +28,7 @@
     var q=lg?lg.textContent.trim():'this question';
     return sp&&sp.textContent.trim()?q+' ('+sp.textContent.trim()+')':q;
   }
+  form.addEventListener('change',function(e){var fs=e.target.closest('fieldset.invalid');if(fs)fs.classList.remove('invalid')});
   form.addEventListener('input',function(e){var el=e.target;if(el.getAttribute('aria-invalid')){el.removeAttribute('aria-invalid');el.removeAttribute('aria-describedby')}});
   form.addEventListener('submit',function(e){
     e.preventDefault();
@@ -32,6 +37,12 @@
       req[i].setAttribute('aria-invalid','true');req[i].setAttribute('aria-describedby','intake-msg');
       say('Please answer: '+questionName(req[i])+'. It is needed to check your route.',true);
       req[i].focus();return}}
+    var groups=form.querySelectorAll('fieldset[data-group-required]');
+    for(var g=0;g<groups.length;g++){var nm=groups[g].getAttribute('data-group-required');if(groups[g].hidden)continue;
+      if(!form.querySelector('input[name="'+nm+'"]:checked')){
+        groups[g].classList.add('invalid');
+        say('Please answer: '+groups[g].querySelector('legend').textContent.trim()+'.',true);
+        groups[g].querySelector('input').focus();return}}
     var btn=document.getElementById('intake-submit');btn.disabled=true;btn.textContent='Sending...';
     fetch(API+'/intake',{method:'POST',headers:{'content-type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(form)).toString()})
       .then(function(r){return r.json().then(function(d){return [r.status,d]})})
