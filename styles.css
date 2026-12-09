@@ -177,7 +177,7 @@ nav a{font-weight:500}nav a:hover{color:var(--accent)}
 .alt::before{content:"";position:absolute;left:0;right:0;top:0;height:28px;background:url(/assets/img/knot-green-on-parchment.svg) repeat-x center/auto 28px;opacity:.55}
 .alt>.wrap{padding-top:18px}
 h2{font-size:clamp(26px,4.6vw,36px);color:var(--accent-d)}
-#included h2::after,#compare h2::after,#faq h2::after,#guides h2::after,#quiz h2::after,#posting h2::after{content:"";display:block;width:64px;height:3px;margin-top:10px;background:linear-gradient(90deg,var(--gold),transparent)}
+#included h2::after,#faq h2::after,#guides h2::after,#quiz h2::after,#posting h2::after{content:"";display:block;width:64px;height:3px;margin-top:10px;background:linear-gradient(90deg,var(--gold),transparent)}
 .steps li{background:#fffdf7;border:1px solid var(--line);outline:1px solid #d8c9a5;outline-offset:-7px;padding:20px 22px 18px 70px;box-shadow:0 10px 24px -20px rgba(20,56,44,.45)}
 .steps li::before{left:20px;top:20px;width:36px;height:36px;background:var(--accent-d);color:var(--gold-l);font:600 17px var(--serif);box-shadow:0 0 0 3px #fffdf7,0 0 0 4px var(--gold)}
 .steps h3{font-size:19px;color:var(--accent-d)}
@@ -241,4 +241,3 @@ ul.tick-list li::before{content:"✓";position:absolute;left:0;top:0;color:var(-
 tr.us-row th,tr.us-row td{background:#eef4ee}
 .compare-table{font-size:14.5px}
 .compare-table th[scope="row"]{min-width:150px}
-.compare-home-link{margin-top:18px}
