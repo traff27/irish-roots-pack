@@ -1,20 +1,25 @@
 # Irish Roots Pack
 
-> Irish Roots Pack is a private UK business (not a government website) offering a free Foreign Births Register eligibility check and a £99 eligibility check and application preparation service for UK residents applying for Irish citizenship through an Irish-born grandparent or an Irish-citizen parent. The applicant orders certificates, submits the DFA's online form, pays the DFA fee and posts the application themselves. UK residents only. No guarantees: only the Department of Foreign Affairs (DFA) decides.
+> Irish Roots Pack is a private UK business (not a government website) that offers a free Foreign Births Register (FBR) eligibility check and an application preparation service for UK residents applying for Irish citizenship through an Irish-born grandparent, or through a parent who was an Irish citizen when they were born abroad. The customer orders certificates, submits the Department of Foreign Affairs (DFA) online form, pays the DFA fee and posts the application themselves. UK residents only. Not legal advice; no guarantee of outcome. Only the DFA decides.
 
-Key facts (checked 30 October 2026 against https://www.ireland.ie/en/dfa/citizenship/born-abroad/registering-a-foreign-birth/):
+Key facts (checked 9 December 2026 against https://www.ireland.ie/en/dfa/citizenship/born-abroad/registering-a-foreign-birth/ and https://www.citizensinformation.ie/en/moving-country/irish-citizenship/foreign-births-register/):
+- Eligible if born outside Ireland and a grandparent was born on the island of Ireland (including Northern Ireland), or a parent was an Irish citizen at the time of your birth though not born in Ireland. Registration makes you an Irish citizen; you can then apply for an Irish passport.
+- Not needed if a parent born on the island of Ireland was an Irish citizen when you were born: you are already a citizen and can apply for a passport directly.
+- Citizenship can pass down only if each generation is registered before the next is born. A child born before a parent was entered on the register cannot qualify through that parent.
 - DFA fee: €278 for 18 and over (€270 plus €8 non-refundable postage and handling); €153 for under 18 (€145 plus €8). Paid online at https://fbr.dfa.ie/.
-- Processing: approximately 12 months, in strict date order.
-- Eligible if born outside Ireland and a grandparent was born on the island of Ireland (including Northern Ireland), or a parent was an Irish citizen at the time of your birth though not born in Ireland.
-- Not needed if a parent born on the island of Ireland was an Irish citizen at your birth: you are already a citizen.
-- Children born before their parent was entered on the register are not eligible through that parent.
-- Irish Roots Pack price: £99 (GBP), separate from DFA and certificate fees. Includes one review of a DFA request for more documents made within 12 months of the order. Contact: hello@irishrootspack.com
+- Processing: approximately 12 months in strict date order (some older DFA pages still say 9 months). Applications needing clarification take longer.
+- Irish Roots Pack prices (GBP, not VAT-registered, no VAT charged): £99 per first applicant; £49 for each extra family applicant (same Irish-born line); optional £49 certificate-ordering add-on, once per order. DFA fee and certificate fees are separate. Includes one review of a DFA request for more documents made within 12 months of the order.
+- Trader: Mark Hutchinson trading as Irish Roots Pack, Ground Floor, Radley House, Richardshaw Road, Leeds, LS28 6LE, UK. ICO registration ZC236168. Contact: hello@irishrootspack.com
+- Mark's father and grandfather were from Londonderry. Mark is not a solicitor and Irish Roots Pack does not give legal advice or advise on British nationality or immigration.
 
-## Service
-- [Home: free eligibility check and £99 application preparation](https://irishrootspack.com/): what's included, posting checklist, DIY comparison, FAQ, refund policy
+## Start here
+- [FAQ: short, sourced answers](https://irishrootspack.com/faq/): eligibility, documents, witnesses, DFA fee, timing, passports, what the service does and doesn't do
+- [Home: free eligibility check and £99 application preparation](https://irishrootspack.com/): answer-first summary, what's included, pricing, posting checklist, FAQ
+- [Complete guide for UK residents](https://irishrootspack.com/guides/foreign-births-register-uk-guide/): who qualifies and every step from certificates to posting
 
 ## About and policies
-- [About us](https://irishrootspack.com/about/): why it exists and who checks every pack
+- [About us](https://irishrootspack.com/about/): who runs it (Mark Hutchinson), business details, how facts are checked
+- [How we compare](https://irishrootspack.com/compare/): prices and terms against other providers, and doing it yourself for free
 - [Sample pack](https://irishrootspack.com/sample/): a fictional example showing the sections and a mismatch we catch
 - [Terms](https://irishrootspack.com/terms/): service, 14-day cancellation right, liability, complaints
 - [Privacy notice](https://irishrootspack.com/privacy/): what we collect, who handles it, 30-day deletion
@@ -38,4 +43,9 @@ Key facts (checked 30 October 2026 against https://www.ireland.ie/en/dfa/citizen
 
 ## Official sources
 - [DFA: Registering a foreign birth](https://www.ireland.ie/en/dfa/citizenship/born-abroad/registering-a-foreign-birth/)
+- [DFA: citizenship by descent FAQs](https://www.dfa.ie/citizenship/born-abroad/born-abroad-citizenship-by-descent-faqs/)
 - [Citizens Information: Foreign Births Register](https://www.citizensinformation.ie/en/moving-country/irish-citizenship/foreign-births-register/)
+- [Citizens Information: Irish citizenship through birth or descent](https://www.citizensinformation.ie/en/moving-country/irish-citizenship/irish-citizenship-through-birth-or-descent/)
+
+## Optional
+- [Full text of the FAQ for language models](https://irishrootspack.com/llms-full.txt)
