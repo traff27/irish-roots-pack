@@ -475,7 +475,6 @@ ol.plain-steps h3{margin:.2rem 0 .3rem;color:var(--accent-d)}
 .intake fieldset.invalid{border:2px solid #9b1c1c}
 ul.fee-list{margin:.3rem 0 .6rem;padding-left:1.2rem;font-size:15px}ul.fee-list li{margin:.2rem 0}
 details.mini.ordering{max-width:720px;margin:18px auto 10px;padding:6px 0 0}
-mark.tbc{background:#fff3b0;padding:0 3px;border-radius:3px}
 .upload-box{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;margin:0 0 16px;box-shadow:var(--shadow)}
 .upload-box label{display:block;font-weight:600;margin-bottom:8px}
 .upload-box input[type=file]{display:block;width:100%;box-sizing:border-box;padding:12px;border:2px dashed var(--line);border-radius:8px;background:#fff;font:inherit;font-size:16px}
