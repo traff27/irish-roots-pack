@@ -488,3 +488,15 @@ details.mini.ordering{max-width:720px;margin:18px auto 10px;padding:6px 0 0}
 .model-form{border:2px solid var(--line);border-radius:var(--r);padding:18px 22px;background:#fff;margin:1rem 0 1.5rem}
 @media print{.model-form{border:1px solid #000}.form-lines .line{min-height:2.2rem}}
 .upload-box h2{margin-top:0}
+
+/* SEO/GEO additions: answer-first block and FAQ page */
+.answer-first{padding-top:36px;padding-bottom:12px}
+.answer-first h2{margin-top:0}
+.answer-lead{font-size:1.15rem;line-height:1.55}
+.answer-facts{padding-left:1.2rem}.answer-facts li{margin:.4rem 0}
+.faq-item{border-top:1px solid var(--line);padding:2px 0 10px}
+.faq-item h3{margin:1rem 0 .35rem}
+.faq-item p{margin:.3rem 0}
+.faq-src a{color:var(--accent)}
+.faq-page .cta-inline{margin-top:2.4rem;padding:6px 20px 12px;border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:var(--r);background:var(--card)}
+@media print{.faq-src{display:none}}
