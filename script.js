@@ -29,12 +29,19 @@
     if(f==='unsure'||g==='unsure'||p==='unsure')return result('check');
     return result('not');
   }
+  // Tell screen-reader users when a new question appears (the result itself is announced by #quiz-result).
+  var prog=document.createElement('p');prog.className='visually-hidden';prog.setAttribute('role','status');prog.setAttribute('aria-live','polite');form.appendChild(prog);
+  var shown=1;
+  function visibleQs(){return form.querySelectorAll('fieldset:not([hidden])').length}
   form.addEventListener('change',function(e){
     var i=order.indexOf(e.target.name);
     order.slice(i+1).forEach(function(q){form.querySelectorAll('input[name="'+q+'"]').forEach(function(x){x.checked=false})});
     evaluate();
+    var n=visibleQs();
+    prog.textContent=(n>shown&&out.hidden)?'Question '+n+' of '+order.length+' is now showing.':'';
+    shown=n;
   });
-  reset.addEventListener('click',function(){form.reset();evaluate()});
+  reset.addEventListener('click',function(){form.reset();evaluate();shown=1;prog.textContent=''});
   document.getElementById('yr').textContent=new Date().getFullYear();
   function openRefund(){var d=document.getElementById('refund');if(d&&location.hash==='#refund')d.open=true}
   window.addEventListener('hashchange',openRefund);openRefund();

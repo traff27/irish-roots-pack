@@ -37,7 +37,7 @@ thead th{background:#e8f0ec;color:var(--accent-d)}tbody th{font-weight:600;width
 .quiz fieldset{border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:16px 18px;margin:0 0 14px}
 legend{font-weight:600;padding:0 4px;font-size:16px}
 .quiz label{display:flex;gap:10px;align-items:center;padding:10px 6px;border-radius:8px;cursor:pointer;font-size:16px}
-.quiz label:hover{background:#f6f2ec}.quiz input{width:20px;height:20px;accent-color:var(--accent)}
+.quiz label:hover{background:#f6f2ec}.quiz input{width:24px;height:24px;min-width:24px;flex:none;accent-color:var(--accent)}
 .result{border-radius:var(--r);padding:18px 20px;margin:6px 0 14px;font-family:var(--sans)}
 .result h3{margin:0 0 6px}.result p{margin:0 0 10px}
 .r-eligible{background:#e5f2ea;border:1px solid #9cc8ae}.r-citizen{background:#e8eefb;border:1px solid #a8b9e6}
@@ -136,7 +136,7 @@ body{font-size:17px;line-height:1.65;color:var(--ink)}
 h1,h2,h3,.brand{font-family:var(--serif);font-weight:600;letter-spacing:-.005em}
 h1{letter-spacing:-.015em}
 h2{position:relative}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+:focus-visible,input[type=date]:focus-within{outline:3px solid #14382c;outline-offset:2px;box-shadow:0 0 0 6px #e2c87f!important;border-radius:4px}
 .site-header{background:rgba(251,248,243,.96);border-bottom:0;box-shadow:0 1px 0 var(--line),0 3px 0 -1px var(--gold)}
 .brand{font-size:19px;color:var(--accent-d)}
 .brand-mark{width:38px;height:38px;border-radius:50%;background:var(--accent-d);color:var(--gold-l);font:600 12px var(--serif);letter-spacing:.04em;box-shadow:0 0 0 2px var(--bg),0 0 0 3.5px var(--gold)}
@@ -390,7 +390,7 @@ details p{margin:0 0 12px}
 .guide-list a{font-family:var(--serif);font-weight:600;color:var(--accent-d)}
 /* tables as cards on mobile */
 @media(max-width:640px){
- .table-wrap{overflow:visible}
+ .table-wrap:has(table.stack){overflow:visible}
  table.stack{background:none;border:0;box-shadow:none}
  table.stack tbody tr{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);margin:0 0 12px;padding:10px 0;box-shadow:var(--shadow)}
  table.stack tr.us-row{border:2px solid var(--gold)}
@@ -439,3 +439,30 @@ ol.plain-steps>li{counter-increment:ps;position:relative;background:var(--paper)
 ol.plain-steps>li::before{content:counter(ps);position:absolute;left:18px;top:16px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--accent-d);color:var(--gold-l);font:600 16px var(--serif);box-shadow:0 0 0 3px var(--paper),0 0 0 4px var(--gold)}
 ol.plain-steps h3{margin:.2rem 0 .3rem;color:var(--accent-d)}
 .last-checked{display:inline-block}
+
+/* Accessibility and admin additions (9 Dec 2026 audit) */
+.skip{position:absolute;left:12px;top:-80px;z-index:100;background:#14382c;color:#fff;padding:12px 18px;border-radius:0 0 10px 10px;font-weight:600;text-decoration:underline}
+.skip:focus{top:0}
+.site-header nav a{display:inline-block;padding:5px 0}
+.crumbs a{display:inline-block;padding:4px 0}
+.intake fieldset{border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:16px 18px;margin:0 0 16px}
+.intake legend{font-weight:600;padding:0 4px}
+.intake .field{display:block;margin:10px 0 0;font-size:15px}
+.intake .field span{display:block;margin-bottom:4px}
+.intake input[type=text],.intake input[type=tel],.intake input[type=date],.intake textarea{width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:16px;background:#fff}
+.intake textarea{min-height:84px;resize:vertical}
+.intake .opts{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:6px}
+.intake .opts label{display:flex;gap:8px;align-items:center;font-size:16px;cursor:pointer;min-height:24px}
+.intake .opts input{width:24px;height:24px;min-width:24px;flex:none;accent-color:var(--accent)}
+.intake .hint{font-size:14px;opacity:.8;margin:4px 0 0}
+.intake .hp{position:absolute;left:-9999px}
+.intake [aria-invalid=true]{border:2px solid #9b1c1c}
+#intake-msg{margin:14px 0}
+#intake-msg .note,.admin-err{border-left-color:#9b1c1c;background:#fdf0ee}
+.admin-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:16px 0}
+.admin-bar label{display:block;font-weight:600}
+.admin-bar input{padding:10px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:16px;min-width:260px}
+.admin-orders button,.admin-bar button{cursor:pointer}
+.admin-answers dt{font-weight:600;margin-top:12px}
+.admin-answers dd{margin:2px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.admin-meta{font-size:15px;color:var(--muted)}
